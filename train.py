@@ -2,11 +2,15 @@ import json
 import numpy as np
 from tensorflow.keras.models import Sequential
 from tensorflow.keras.layers import Dense, Dropout
-from sklearn.preprocessing import LabelEncoder
+from tensorflow.keras.utils import set_random_seed
 import pickle
 
+from nlp import bag_of_words, tokenize
+
+set_random_seed(42)  # same data gives a consistent model
+
 # Load intents
-with open('data/intents.json') as file:
+with open('data/intents.json', encoding='utf-8') as file:
     data = json.load(file)
 
 # Prepare training data
@@ -17,7 +21,7 @@ docs_y = []
 
 for intent in data['intents']:
     for pattern in intent['patterns']:
-        words.extend(pattern.split())
+        words.extend(tokenize(pattern))
         docs_x.append(pattern)
         docs_y.append(intent['tag'])
     if intent['tag'] not in labels:
@@ -32,7 +36,7 @@ output = []
 out_empty = [0] * len(labels)
 
 for x, doc in enumerate(docs_x):
-    bag = [1 if word in doc.split() else 0 for word in words]
+    bag = bag_of_words(doc, words)
     output_row = out_empty[:]
     output_row[labels.index(docs_y[x])] = 1
     training.append(bag)

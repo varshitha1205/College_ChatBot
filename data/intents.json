@@ -2,23 +2,128 @@
   "intents": [
     {
       "tag": "greeting",
-      "patterns": ["hi", "hello", "hey"],
-      "responses": ["Hello! How can I assist you today?"]
+      "patterns": ["hi", "hello", "hey", "hi there", "hello there", "good morning", "good afternoon", "good evening", "greetings", "howdy"],
+      "responses": ["Hello! Welcome to Harlan Ridge University. What would you like to know?"]
     },
     {
       "tag": "admission",
-      "patterns": ["how to apply", "admission process", "how to get admission"],
-      "responses": ["To apply, visit the college website and fill out the online form."]
+      "patterns": ["how to apply", "how do i apply", "admission process", "how to get admission", "admission", "apply online", "application form", "where is the application", "how do i enroll", "enrollment", "how can i join", "how do i register", "registration process", "applying for a course", "application fee", "application deadline", "deadline to apply", "when is the application due", "early action", "regular decision", "transfer student", "transfer application", "freshman application", "graduate application", "common app", "is there a fee to apply", "fee to apply"],
+      "responses": ["Apply online with the Common Application. The fee is $50, and you can request a waiver.\n\nFor fall 2027, the regular decision deadline is January 15, 2027. Transfer applications are due April 1, 2027.\n\nSee [how to apply](#apply) or email admissions@harlanridge.example."]
     },
     {
-      "tag": "fees",
-      "patterns": ["what are the fees", "how much is the fee", "cost"],
-      "responses": ["The fees vary by course. Please check the official website for details."]
+      "tag": "requirements",
+      "patterns": ["requirements", "admission requirements", "eligibility", "am i eligible", "minimum gpa", "gpa required", "what gpa do i need", "gpa", "sat score", "act score", "sat", "act", "is the sat required", "test optional", "test scores", "minimum marks", "qualification", "acceptance rate", "prerequisites", "gre", "gmat", "is the gre required", "do you require the gre", "gre for graduate programs", "require sat scores"],
+      "responses": ["First-year students need a high school diploma or GED and a GPA of at least 2.75. SAT and ACT scores are optional.\n\nMaster's programs need a bachelor's degree with a GPA of at least 3.0. The GRE and GMAT are not required."]
+    },
+    {
+      "tag": "documents",
+      "patterns": ["documents", "required documents", "documents required for admission", "which certificates are needed", "certificates", "what should i bring", "admission documents", "papers required", "transcript", "transcripts", "high school transcript", "recommendation letter", "letters of recommendation", "personal essay", "essay", "list of documents", "application materials", "how long can my essay be", "essay length"],
+      "responses": ["To complete your application, send:\n• The Common Application form\n• Your official high school transcript\n• One recommendation letter from a teacher or counselor\n• A personal essay of up to 650 words\n• SAT or ACT scores, if you want them considered\n\nSee [how to apply](#apply)."]
+    },
+    {
+      "tag": "international",
+      "patterns": ["international students", "international student", "international admission", "foreign student", "student visa", "visa", "f1 visa", "f1", "i20", "i 20 form", "toefl", "ielts", "toefl score", "english test", "english proficiency", "duolingo", "study in the usa", "overseas applicant"],
+      "responses": ["International students need a TOEFL score of 80, IELTS 6.5 or Duolingo 110.\n\nAfter you are admitted and show proof of funds, we send the I-20 form you need for an F-1 visa.\n\nQuestions: international@harlanridge.example"]
+    },
+    {
+      "tag": "courses",
+      "patterns": ["courses", "courses offered", "what courses do you offer", "which courses are available", "majors", "what majors do you have", "programs", "degrees", "departments", "undergraduate programs", "graduate programs", "masters programs", "bachelors degree", "computer science", "data science", "mechanical engineering", "engineering", "business", "accounting", "finance degree", "marketing", "biology", "psychology", "english major", "nursing", "public health", "elementary education", "education major", "mba", "ms in computer science", "minor", "specialization"],
+      "responses": ["Undergraduate majors:\n• Engineering and Computing: Computer Science, Data Science, Mechanical Engineering\n• Business: Accounting, Finance, Marketing\n• Arts and Sciences: Biology, English, Psychology\n• Health and Education: Elementary Education, Nursing, Public Health\n\nMaster's degrees: MBA, MS in Computer Science, MS in Data Science and MEd.\n\nSee [all programs](#programs)."]
+    },
+    {
+      "tag": "tuition",
+      "patterns": ["what are the fees", "how much is the fee", "fee", "cost", "how much does it cost", "tuition", "tuition fees", "tuition cost", "fee structure", "course fees", "what is the price", "how much do i pay", "payment", "costs", "is it expensive", "mba tuition", "mba fee", "cost of attendance", "total cost", "annual fee", "semester fee", "in state tuition", "out of state tuition", "payment plan", "pay tuition", "billing", "how much is the mba program", "mba program cost", "how expensive is it", "expensive to study"],
+      "responses": ["Tuition for 2027-28, per year:\n• Undergraduate: $34,800\n• MBA: $28,500\n• MS: $24,600\n• MEd: $18,900\n\nWith fees, a double room and meals, an undergraduate living on campus pays $48,600 before aid. Tuition is the same for students from every state.\n\nSee [tuition and aid](#tuition)."]
+    },
+    {
+      "tag": "aid",
+      "patterns": ["financial aid", "scholarships", "scholarship", "merit scholarship", "fafsa", "fafsa deadline", "grants", "student loans", "loan", "work study", "how do i get a scholarship", "apply for scholarship", "apply for financial aid", "need based aid", "can i get aid", "tuition assistance", "pell grant", "is there any scholarship", "financial help", "help paying for college", "low income families", "how can i afford it", "submit the fafsa", "when do i submit the fafsa"],
+      "responses": ["Merit scholarships range from $5,000 to $18,000 a year. We consider every first-year applicant, so there is no separate form.\n\nFor grants, loans and work-study, submit the FAFSA by February 1, 2027.\n\nQuestions: aid@harlanridge.example"]
+    },
+    {
+      "tag": "housing",
+      "patterns": ["housing", "hostel", "dorm", "dorms", "residence hall", "residence halls", "on campus housing", "accommodation", "rooms", "double room", "single room", "roommate", "housing cost", "dorm cost", "how much is a dorm", "is there a hostel", "live on campus", "where do students live", "housing application", "off campus housing", "do freshmen have to live on campus"],
+      "responses": ["We have five residence halls. A double room is $7,400 a year.\n\nFirst-year students live on campus unless they commute from a family home. Housing applications open on March 1, 2027.\n\nSee [campus life](#life) or email housing@harlanridge.example."]
+    },
+    {
+      "tag": "dining",
+      "patterns": ["dining", "food", "meal plan", "meal plans", "cafeteria", "dining hall", "where can i eat", "meals", "breakfast", "lunch", "dinner", "vegetarian food", "vegan options", "halal food", "food allergies", "canteen", "cafe", "meal plan cost", "breakfast hours", "what is for breakfast in the dining hall"],
+      "responses": ["The full meal plan is $5,200 a year. The Commons dining hall is open daily, 7 am to 9 pm, and serves vegetarian, vegan, halal and gluten-free food.\n\nThe library cafe is open on weekdays, 8 am to 4 pm."]
+    },
+    {
+      "tag": "transport",
+      "patterns": ["transport", "bus", "shuttle", "campus shuttle", "shuttle schedule", "bus routes", "bus schedule", "transportation", "is there a bus", "bus timings", "parking", "parking permit", "where can i park", "parking cost", "student parking", "car on campus", "can freshmen have cars", "bike", "getting around", "bring my car", "can i bring a car", "do freshmen have cars", "shuttle on weekdays", "how often does the shuttle run", "bus stop on campus"],
+      "responses": ["The campus shuttle is free with a student ID. On weekdays it runs every 20 minutes, 7 am to 10 pm.\n\nA student parking permit is $180 a year. First-year students can bring a car."]
+    },
+    {
+      "tag": "careers",
+      "patterns": ["careers", "career center", "placements", "placement", "jobs", "job opportunities", "recruiters", "companies", "recruitment", "internship", "internships", "co op", "career fair", "salary", "average salary", "job placement rate", "resume help", "mock interview", "employment", "on campus jobs"],
+      "responses": ["The Career Center helps with internships, resumes and mock interviews. It also runs career fairs in September and February.\n\n91% of the class of 2025 had a job or a graduate school place within six months.\n\nBook a visit: careers@harlanridge.example"]
+    },
+    {
+      "tag": "library",
+      "patterns": ["library", "library hours", "books", "how many books", "journals", "ebooks", "digital library", "borrow books", "library books", "study rooms", "study room", "quiet study", "library open", "is the library open on weekends", "librarian", "book a study room", "when does the library close", "library hours on friday", "library hours on sunday"],
+      "responses": ["Whitcomb Library is open Monday to Thursday, 7:30 am to midnight, Friday until 8 pm, and weekends from 10 am to 10 pm.\n\nIt has 24 study rooms you can book. Email library@harlanridge.example."]
+    },
+    {
+      "tag": "grades",
+      "patterns": ["exam", "exams", "results", "exam results", "semester results", "grades", "check my grades", "final exams", "finals", "when are finals", "finals schedule", "exam schedule", "official transcript request", "registrar", "gpa calculation", "add or drop a class", "drop a class", "withdraw from a class", "midterms", "when will grades be posted", "grades posted"],
+      "responses": ["Final exams for spring 2027 are May 3 to 7. Grades are posted in the student portal within five days.\n\nFor transcripts, or to add or drop a class, email registrar@harlanridge.example."]
+    },
+    {
+      "tag": "portal",
+      "patterns": ["portal", "student portal", "student login", "login", "log in", "sign in", "how do i log in", "erp", "erp login", "password", "forgot password", "reset my password", "it help", "help desk", "student email", "wifi", "canvas", "online classes login"],
+      "responses": ["This is a sample site, so there is no student portal to sign in to.\n\nOn a real site, a link to the portal would go here. Never share your password in a chat."]
+    },
+    {
+      "tag": "calendar",
+      "patterns": ["academic calendar", "calendar", "holidays", "list of holidays", "spring break", "when is spring break", "semester start date", "when does the semester start", "when do classes start", "first day of class", "semester dates", "fall semester", "spring semester", "commencement", "graduation", "graduation date", "important dates", "vacation", "graduation ceremony", "when is graduation"],
+      "responses": ["• January 11, 2027: spring classes begin\n• March 8 to 12, 2027: spring break\n• May 3 to 7, 2027: final exams\n• May 15, 2027: commencement\n• August 23, 2027: fall classes begin\n\nSee [key dates](#dates)."]
+    },
+    {
+      "tag": "contact",
+      "patterns": ["contact", "contact number", "phone number", "phone", "email", "email address", "whom should i contact", "call", "office hours", "office timings", "helpline", "contact details", "admissions office number", "talk to someone", "speak to a person", "enquiry", "call admissions", "who do i contact"],
+      "responses": ["Admissions: (555) 555-0142\nGeneral: (555) 555-0100\nAdmissions email: admissions@harlanridge.example\n\nOffice hours: Monday to Friday, 8:30 am to 5 pm Eastern Time\n\nSee [contact details](#contact)."]
+    },
+    {
+      "tag": "visit",
+      "patterns": ["location", "address", "where is the college located", "where is it located", "where are you located", "how to reach", "how do i reach the college", "directions", "map", "landmark", "how far", "visit", "campus tour", "tour", "book a tour", "schedule a visit", "virtual tour", "open house", "nearest airport", "which state", "which city"],
+      "responses": ["Harlan Ridge University, 1200 College Avenue, Harlan Ridge, Ohio.\n\nCampus tours leave the Welcome Center on weekdays at 10 am and 2 pm. To book, email visit@harlanridge.example."]
+    },
+    {
+      "tag": "about",
+      "patterns": ["about the college", "tell me about the university", "what is harlan ridge university", "about harlan ridge", "about hru", "when was it founded", "founded", "established", "history", "accreditation", "is it accredited", "accredited", "ranking", "college ranking", "how many students", "student population", "class size", "student faculty ratio", "private or public", "is it a private university", "mission"],
+      "responses": ["Harlan Ridge University is a private university in Ohio, founded in 1891. It has 4,800 students and 14 students for each faculty member.\n\nIt is a made-up university, created for this chatbot demo."]
+    },
+    {
+      "tag": "safety",
+      "patterns": ["safety", "campus safety", "campus police", "security", "emergency", "is the campus safe", "report a crime", "harassment", "title ix", "hazing", "report hazing", "bullying", "discrimination", "complaint", "file a complaint", "safe walk", "lost and found", "i feel unsafe", "contact campus safety", "who do i call to report a crime", "crime", "someone is harassing me", "harassing", "harassed", "someone is following me", "stalking", "i was attacked", "i was assaulted", "someone is threatening me", "bullied"],
+      "responses": ["If you are in danger, call 911 now.\n\nCampus Safety is open 24 hours: (555) 555-0111. To report hazing, harassment or discrimination, email deanofstudents@harlanridge.example."]
+    },
+    {
+      "tag": "health",
+      "patterns": ["health center", "health", "doctor", "nurse", "clinic", "counseling", "mental health", "therapist", "i am sick", "i feel sick", "medical", "health insurance", "vaccines", "immunization", "stress", "anxiety", "depressed", "i am depressed", "suicide", "i am feeling depressed", "someone to talk to about stress", "i feel anxious", "i feel lonely", "i am overwhelmed", "see a doctor", "where can i see a nurse"],
+      "responses": ["If you are in crisis, call or text 988 at any time. In an emergency, call 911.\n\nThe Health and Counseling Center is open on weekdays, 8 am to 6 pm. Counseling is free for students. Call (555) 555-0125."]
+    },
+    {
+      "tag": "activities",
+      "patterns": ["clubs", "student clubs", "student organizations", "sports", "athletics", "basketball", "soccer", "football team", "gym", "recreation center", "fitness center", "greek life", "fraternity", "sorority", "activities", "events", "things to do", "student life", "campus life", "join a club", "intramural sports", "swimming pool"],
+      "responses": ["There are over 90 student clubs and 14 varsity teams, the Harlan Ridge Herons.\n\nThe recreation center has a gym, a pool and a climbing wall. It is free with a student ID.\n\nSee [campus life](#life)."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "thank you so much", "thanks a lot", "ok thanks", "great thanks", "helpful"],
+      "responses": ["You're welcome! Ask me anything else about the university."]
     },
     {
       "tag": "goodbye",
-      "patterns": ["bye", "goodbye", "see you"],
+      "patterns": ["bye", "goodbye", "see you", "bye bye", "see you later", "good bye", "good night", "farewell", "talk to you later"],
       "responses": ["Goodbye! Have a great day!"]
+    },
+    {
+      "tag": "unknown",
+      "patterns": ["what is the weather today", "will it rain tomorrow", "temperature outside", "tell me a funny joke", "sing a song", "play a song", "listen to music", "best movie", "recommend a movie", "tv show", "watch netflix", "video game", "who won the match", "who won the game", "football score", "cricket score", "basketball score last night", "world cup winner", "olympics", "favorite team", "who is the president", "prime minister", "election results", "politics", "government news", "latest news", "capital of a country", "population of india", "biggest country in the world", "history of rome", "world war", "who invented electricity", "who invented the light bulb", "who discovered gravity", "how far is the sun", "planets in space", "life on other planets", "meaning of life", "do aliens exist", "are you human", "are you a robot", "do you love me", "will you marry me", "how old are you", "what is your favorite color", "recipe for pasta", "how to cook rice", "how to bake a cake", "cook dinner tonight", "best food in the world", "best restaurant in town", "order a pizza", "price of gold", "price of a phone", "how much does a car cost", "how much does a laptop cost", "buy a house", "buy shoes online", "amazon order", "stock market", "invest money", "bitcoin price", "open a bank account", "credit card", "pay my taxes", "fix my car", "repair my phone", "fix my computer", "book a flight", "book a hotel", "cheap flights to paris", "train ticket", "bus to chicago", "travel to london", "vacation in hawaii", "write a python program", "write code for me", "write a poem", "write a story", "do my homework", "solve this equation", "what is 5 plus 7", "multiply numbers", "square root", "translate this to french", "translate a sentence", "say hello in japanese", "good book to read", "who wrote harry potter", "famous actor", "celebrity gossip", "how to lose weight", "how to grow taller", "train a dog", "cat food", "pet care", "what time is it", "what day is it today", "salary of a doctor in canada", "how much does a lawyer earn", "how to make money fast", "baby names", "fashion trends", "car engine", "bible verse", "horoscope today", "lottery numbers", "how much does a phone cost", "how much does a watch cost", "cost of a plane", "cost of living in a city", "is there life on the moon", "distance to the moon", "how far is new york", "salary of an actor", "salary of a football player", "translate hello", "translate good morning", "make pancakes", "make breakfast at home", "how do engines work", "how do magnets work", "how does the internet work", "science facts", "do my math", "best phone", "famous singer", "famous painter", "how tall is a giraffe", "animals", "gardening", "clothes to wear", "dating advice", "relationship advice", "legal advice", "you are stupid", "you are useless", "shut up", "jump start a car", "call my mom", "call my friend"],
+      "responses": ["I'm sorry, I can't answer that. I can only help with questions about Harlan Ridge University, such as admissions, programs, tuition, financial aid, housing or campus visits.\n\nPlease choose a topic below or ask me something about the university."]
     }
   ]
 }
