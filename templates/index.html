@@ -1,37 +1,318 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>College Chatbot</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Harlan Ridge University</title>
+    <link rel="icon" href="{{ url_for('static', filename='logo.svg') }}" type="image/svg+xml">
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
-    <div class="container">
-        <h1>College Chatbot</h1>
-        <div id="chatbox">
-            <p>Chatbot: Hello! How can I assist you today?</p>
+    <!-- Harlan Ridge University is made up. All names, fees, dates and contacts are sample data. -->
+    <header class="site-header" id="top">
+        <div class="wrap">
+            <a class="brand" href="#top">
+                <img src="{{ url_for('static', filename='logo.svg') }}" alt="" width="48" height="48">
+                <span>Harlan Ridge University</span>
+            </a>
+            <nav aria-label="Main">
+                <a href="#programs">Programs</a>
+                <a href="#apply">Apply</a>
+                <a href="#tuition">Tuition</a>
+                <a href="#life">Campus life</a>
+                <a href="#dates">Key dates</a>
+                <a href="#contact">Contact</a>
+            </nav>
         </div>
-        <form id="form" onsubmit="sendMessage(event)">
-            <input type="text" id="msg" name="msg" placeholder="Type your message..." autocomplete="off">
-            <button type="submit">Send</button>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="{{ url_for('static', filename='hero.svg') }}" alt="Illustration of a brick university hall with a white clock tower, autumn trees and green hills">
+            <div class="wrap">
+                <div class="hero-text">
+                    <h1>Small classes, big Ohio sky</h1>
+                    <p>Harlan Ridge is a private university with 14 students for each faculty member. Choose from 12 majors and four master’s degrees.</p>
+                    <a class="button" href="#apply">Apply for fall 2027</a>
+                    <a class="text-link" href="#contact">Visit campus</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="wrap section" id="programs">
+            <h2>Programs</h2>
+            <div class="programs">
+                <div>
+                    <h3>Engineering and Computing</h3>
+                    <ul><li>Computer Science</li><li>Data Science</li><li>Mechanical Engineering</li></ul>
+                </div>
+                <div>
+                    <h3>Business</h3>
+                    <ul><li>Accounting</li><li>Finance</li><li>Marketing</li></ul>
+                </div>
+                <div>
+                    <h3>Arts and Sciences</h3>
+                    <ul><li>Biology</li><li>English</li><li>Psychology</li></ul>
+                </div>
+                <div>
+                    <h3>Health and Education</h3>
+                    <ul><li>Elementary Education</li><li>Nursing</li><li>Public Health</li></ul>
+                </div>
+            </div>
+            <p class="masters"><strong>Master’s degrees:</strong> MBA, MS in Computer Science, MS in Data Science and MEd.</p>
+        </section>
+
+        <section class="apply" id="apply">
+            <div class="wrap section">
+                <h2>How to apply</h2>
+                <ol>
+                    <li>
+                        <h3>Fill in the Common Application</h3>
+                        <p>The fee is $50. You can request a waiver on the form.</p>
+                    </li>
+                    <li>
+                        <h3>Send your documents</h3>
+                        <p>We need your high school transcript, one recommendation letter and a personal essay of up to 650 words. SAT and ACT scores are optional.</p>
+                    </li>
+                    <li>
+                        <h3>Submit by January 15, 2027</h3>
+                        <p>Transfer applications are due April 1, 2027.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="wrap section split" id="tuition">
+            <div>
+                <h2>Tuition and aid</h2>
+                <p>Merit scholarships range from $5,000 to $18,000 a year. We consider every first-year applicant, so there is no separate form.</p>
+                <p>For grants, loans and work-study, submit the FAFSA by February 1, 2027.</p>
+            </div>
+            <table>
+                <caption>Cost per year, 2027-28</caption>
+                <tbody>
+                    <tr><th scope="row">Undergraduate tuition</th><td>$34,800</td></tr>
+                    <tr><th scope="row">Student fees</th><td>$1,200</td></tr>
+                    <tr><th scope="row">Double room</th><td>$7,400</td></tr>
+                    <tr><th scope="row">Full meal plan</th><td>$5,200</td></tr>
+                    <tr class="total"><th scope="row">Undergraduate on campus, before aid</th><td>$48,600</td></tr>
+                    <tr><th scope="row">MBA tuition</th><td>$28,500</td></tr>
+                    <tr><th scope="row">MS tuition</th><td>$24,600</td></tr>
+                    <tr><th scope="row">MEd tuition</th><td>$18,900</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="life" id="life">
+            <div class="wrap section">
+                <h2>Campus life</h2>
+                <dl>
+                    <div><dt>Housing</dt><dd>First-year students live in one of five residence halls, unless they commute from a family home.</dd></div>
+                    <div><dt>Dining</dt><dd>The Commons is open daily, 7 am to 9 pm, with vegetarian, vegan, halal and gluten-free food.</dd></div>
+                    <div><dt>Getting around</dt><dd>The shuttle is free with a student ID and runs every 20 minutes on weekdays.</dd></div>
+                    <div><dt>Clubs and sports</dt><dd>Join one of 90 clubs, or cheer for the Harlan Ridge Herons in 14 varsity sports.</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <section class="wrap section" id="dates">
+            <h2>Key dates in 2027</h2>
+            <table>
+                <tbody>
+                    <tr><th scope="row">January 11</th><td>Spring classes begin</td></tr>
+                    <tr><th scope="row">January 15</th><td>Regular decision deadline for fall</td></tr>
+                    <tr><th scope="row">February 1</th><td>FAFSA due</td></tr>
+                    <tr><th scope="row">March 8 to 12</th><td>Spring break</td></tr>
+                    <tr><th scope="row">May 3 to 7</th><td>Final exams</td></tr>
+                    <tr><th scope="row">May 15</th><td>Commencement</td></tr>
+                    <tr><th scope="row">August 23</th><td>Fall classes begin</td></tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+        <div class="wrap">
+            <div>
+                <h2>Visit and contact</h2>
+                <p>1200 College Avenue, Harlan Ridge, Ohio</p>
+                <p>Campus tours leave the Welcome Center on weekdays at 10 am and 2 pm.</p>
+            </div>
+            <dl>
+                <div><dt>Admissions</dt><dd>(555) 555-0142<br>admissions@harlanridge.example</dd></div>
+                <div><dt>Campus tours</dt><dd>visit@harlanridge.example</dd></div>
+                <div><dt>General</dt><dd>(555) 555-0100<br>info@harlanridge.example</dd></div>
+            </dl>
+            <p class="sample">Harlan Ridge University is a made-up college for a chatbot demo. All details are sample data.</p>
+        </div>
+    </footer>
+
+    <button type="button" id="open-chat" aria-label="Open chatbot" aria-expanded="false" aria-controls="chat">
+        <svg viewBox="0 0 32 32" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+            <path d="M5 6h22a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H15l-7 6v-6H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/>
+            <path d="M10 14.500h.01M16 14.500h.01M22 14.500h.01" stroke-width="3.500"/>
+        </svg>
+    </button>
+
+    <section id="chat" role="dialog" aria-labelledby="chat-title" hidden>
+        <header class="chat-header">
+            <img src="{{ url_for('static', filename='logo.svg') }}" alt="" width="40" height="40">
+            <h2 id="chat-title">Harlan Ridge Chatbot</h2>
+            <button type="button" id="close-chat" aria-label="Close chatbot">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+            </button>
+        </header>
+
+        <div id="chatbox" role="log" aria-label="Conversation" tabindex="0">
+            <div class="message bot">
+                <p>Hello! Welcome to Harlan Ridge University. Choose a topic or type your question.</p>
+            </div>
+            <div id="options" role="group" aria-label="Topics">
+                <button type="button" data-question="How do I apply?">Admissions</button>
+                <button type="button" data-question="What are the admission requirements?">Requirements</button>
+                <button type="button" data-question="Which programs are offered?">Programs</button>
+                <button type="button" data-question="What is the tuition?">Tuition</button>
+                <button type="button" data-question="How do I apply for financial aid?">Financial aid</button>
+                <button type="button" data-question="What is on-campus housing like?">Housing</button>
+                <button type="button" data-question="What are the dining options?">Dining</button>
+                <button type="button" data-question="Is there a campus shuttle?">Shuttle and parking</button>
+                <button type="button" data-question="What does the Career Center do?">Careers</button>
+                <button type="button" data-question="What are the important dates?">Key dates</button>
+                <button type="button" data-question="How do I book a campus tour?">Visit</button>
+                <button type="button" data-question="What are the contact details?">Contact</button>
+            </div>
+        </div>
+
+        <form id="form">
+            <label for="msg" class="visually-hidden">Your question</label>
+            <input type="text" id="msg" name="msg" placeholder="Type your question" autocomplete="off">
+            <button type="submit" id="send">Send</button>
         </form>
-    </div>
+        <p class="note">Sample answers for a made-up university.</p>
+    </section>
+
     <script>
-        function sendMessage(event) {
-            event.preventDefault();
-            var msg = document.getElementById('msg').value;
-            if (msg.trim() === '') return;
-            document.getElementById('chatbox').innerHTML += '<p>You: ' + msg + '</p>';
-            fetch('/get_response', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-                body: 'msg=' + encodeURIComponent(msg)
-            })
-            .then(response => response.text())
-            .then(data => {
-                document.getElementById('chatbox').innerHTML += '<p>Chatbot: ' + data + '</p>';
-                document.getElementById('msg').value = '';
-            });
+        const chat = document.getElementById('chat');
+        const openButton = document.getElementById('open-chat');
+        const chatbox = document.getElementById('chatbox');
+        const options = document.getElementById('options');
+        const input = document.getElementById('msg');
+        const askButtons = document.querySelectorAll('#options button, #send');
+        let waiting = false;
+
+        // On touch screens, focusing the box would open the keyboard over the topics
+        function focusInput() {
+            if (matchMedia('(hover: hover)').matches) input.focus();
         }
+
+        function setOpen(open) {
+            chat.hidden = !open;
+            openButton.hidden = open;
+            openButton.setAttribute('aria-expanded', open);
+            if (open) focusInput();
+            else openButton.focus();
+        }
+
+        // Adds text to an element, turning [label](#section) or [label](https://...),
+        // web addresses and email addresses into links
+        function addTextWithLinks(element, text) {
+            const pattern = /\[([^\]]+)\]\((#[\w-]+|https:\/\/[^\s)]+)\)|(https:\/\/\S+)|([\w.]+@[\w.]+\w)/g;
+            let end = 0;
+            for (const match of text.matchAll(pattern)) {
+                const [whole, label, target, url, email] = match;
+                element.append(text.slice(end, match.index));
+                end = match.index + whole.length;
+
+                const link = document.createElement('a');
+                link.href = target || url || 'mailto:' + email;
+                link.textContent = label || url || email;
+                if (link.protocol === 'https:' && !target?.startsWith('#')) {
+                    link.target = '_blank';
+                    link.rel = 'noopener';
+                }
+                element.append(link);
+            }
+            element.append(text.slice(end));
+        }
+
+        function addMessage(sender, text) {
+            const message = document.createElement('div');
+            message.className = 'message ' + sender;
+            const p = document.createElement('p');
+            if (sender === 'bot') {
+                addTextWithLinks(p, text);
+            } else {
+                // textContent shows the message as plain text, never as HTML
+                p.textContent = text;
+            }
+            message.appendChild(p);
+            // Keep the topics below the latest message
+            chatbox.insertBefore(message, options);
+            return message;
+        }
+
+        function setWaiting(value) {
+            waiting = value;
+            options.hidden = value;
+            askButtons.forEach(button => button.disabled = value);
+        }
+
+        async function ask(question) {
+            question = question.trim();
+            if (question === '' || waiting) return;
+
+            const asked = addMessage('user', question);
+            setWaiting(true);
+            const typing = addMessage('bot', 'Typing…');
+            typing.classList.add('typing');
+            chatbox.scrollTop = chatbox.scrollHeight;
+
+            let reply;
+            let failed = false;
+            try {
+                const response = await fetch('/get_response', {
+                    method: 'POST',
+                    body: new URLSearchParams({ msg: question })
+                });
+                if (!response.ok) throw new Error('Server error ' + response.status);
+                reply = await response.text();
+            } catch (error) {
+                failed = true;
+                reply = 'I couldn’t reach the server. Check that the app is running, then send your question again.';
+            }
+
+            typing.remove();
+            addMessage('bot', reply).classList.toggle('error', failed);
+            setWaiting(false);
+            // Put the question at the top, so long answers are read from the start
+            chatbox.scrollTop = asked.offsetTop - 12;
+            if (!chat.hidden) focusInput();
+        }
+
+        openButton.addEventListener('click', () => setOpen(true));
+        document.getElementById('close-chat').addEventListener('click', () => setOpen(false));
+        chat.addEventListener('keydown', event => {
+            if (event.key === 'Escape') setOpen(false);
+        });
+
+        document.getElementById('form').addEventListener('submit', event => {
+            event.preventDefault();
+            if (waiting) return;
+            const question = input.value;
+            input.value = '';
+            ask(question);
+        });
+
+        // On phones the chat covers the page, so close it to show the linked section
+        chatbox.addEventListener('click', event => {
+            const link = event.target.closest('a[href^="#"]');
+            if (link && matchMedia('(max-width: 500px)').matches) setOpen(false);
+        });
+
+        options.addEventListener('click', event => {
+            const button = event.target.closest('button');
+            if (button) ask(button.dataset.question);
+        });
     </script>
 </body>
 </html>
